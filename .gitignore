@@ -1,0 +1,15 @@
+# Environment
+.env
+
+# Claude Code
+.claude/
+
+# User-generated content
+uploads/*
+output/*
+images/*
+
+# Keep directory structure
+!uploads/.gitkeep
+!output/.gitkeep
+!images/.gitkeep
